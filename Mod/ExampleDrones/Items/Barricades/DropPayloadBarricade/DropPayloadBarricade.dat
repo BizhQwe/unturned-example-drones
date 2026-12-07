@@ -1,0 +1,15 @@
+GUID a5fd1b43855e4dc9b1fb377b65199dc6
+Type Barricade
+Rarity Epic
+Useable Barricade
+Build Door
+ID 55300
+
+Size_X 1
+Size_Y 2
+Size_Z 0.3
+
+Health 100
+Range 2
+
+Has_Clip_Prefab false

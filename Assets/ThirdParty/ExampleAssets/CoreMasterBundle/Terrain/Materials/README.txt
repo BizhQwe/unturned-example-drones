@@ -1,0 +1,1 @@
+Landscape material textures have to be marked as readable/writeable because Unity's basemap system reads them on the CPU.

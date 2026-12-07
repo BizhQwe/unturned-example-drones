@@ -1,0 +1,49 @@
+GUID 8131f0db5da14165985d16d8d660ec06
+Type Vehicle
+Rarity Epic
+ID 55000
+
+Speed_Min -2
+Speed_Max 2
+
+Steer_Min 25
+Steer_Max 25
+
+Battery_Powered
+BatteryMode_Driving burn
+Battery_Burn_Rate 25
+
+Bumper_Multiplier 0.1
+
+Can_Be_Locked false
+
+Health_Min 30
+Health_Max 40
+Health 50
+
+Drops_Min 0
+Drops_Max 0
+
+LockMouse
+Engine Plane
+Reclined
+
+Turrets 1
+Turret_0_Seat_Index 0
+Turret_0_Item_ID 55101
+Turret_0_Yaw_Min 0
+Turret_0_Yaw_Max 0
+Turret_0_Pitch_Min 90
+Turret_0_Pitch_Max 90
+
+Explosion_Force_Multiplier 0
+
+Air_Turn_Responsiveness 2
+Air_Steer_Min 2
+Air_Steer_Max 2
+
+Valid_Speed_Horizontal 300
+
+Buildable_Placement_Rule Block
+
+Has_Clip_Prefab false

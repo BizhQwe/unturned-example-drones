@@ -1,0 +1,167 @@
+ManifestFileVersion: 0
+CRC: 140234226
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: fb1917c42a9a32cb20a9a680f0cebf23
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 83e69184eafa40cb33f37f221bba48f7
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: fb1917c42a9a32cb20a9a680f0cebf23
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 75
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 84
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 111
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a6e9242e5cb8b78429e422f41de137fd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 78740986f845bd943b99707a83731520, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b5b6c0e528f36d54e96c15dbac815a92, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e7b0c7a1890d68343a53b847ecace7a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e854a062516b19e408d34000c8d2104c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 05d6a6ffeefdfbb46906bda20cc602c7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9a6574c231b4b6942a07bda09514bf64, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 851463f9b107a3146a0057e73b10cc15, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8b9fca802cbc94c4dad77e4b5b5f7a3a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ad7d47880fe36e1439d29de63a28f931, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 119
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 138
+  Script: {instanceID: 0}
+- Class: 153
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 205
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 1773428102
+  Script: {instanceID: 0}
+- Class: 1818360608
+  Script: {instanceID: 0}
+- Class: 1818360609
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Slider/SliderEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+Assets:
+- Assets/ExampleDrones/Bundles/Effects/KamikazeExplosion/Effect.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/DropPayloadBarricade/Barricade.prefab
+- Assets/ExampleDrones/Bundles/Items/Guns/DroneController/Item.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/KamikazeDroneBarricade/Barricade.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/KamikazeDroneBarricade/Animations.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/DropDroneBarricade/Animations.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/DropDroneBarricade/Barricade.prefab
+- Assets/ExampleDrones/Bundles/Items/Guns/KamikazeController/Animations.prefab
+- Assets/ExampleDrones/Bundles/Items/Magazines/ControllerBattery/Magazine.prefab
+- Assets/ExampleDrones/Bundles/Vehicles/KamikazeDrone/Vehicle.prefab
+- Assets/ExampleDrones/Bundles/Items/Guns/DroneController/Animations.prefab
+- Assets/ExampleDrones/Bundles/Items/Guns/KamikazeController/Item.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/DropDroneBarricade/Item.prefab
+- Assets/ExampleDrones/Bundles/Effects/DropPayloadExplosion/Effect.prefab
+- Assets/ExampleDrones/Bundles/Items/Guns/DroneController/Projectile.prefab
+- Assets/ExampleDrones/Bundles/Items/Magazines/ControllerBattery/Item.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/DropPayloadBarricade/Item.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/KamikazeDroneBarricade/Item.prefab
+- Assets/ExampleDrones/Bundles/Vehicles/DropDrone/Vehicle.prefab
+- Assets/ExampleDrones/Bundles/Items/Barricades/DropPayloadBarricade/Animations.prefab
+Dependencies: []

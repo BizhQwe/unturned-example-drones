@@ -1,0 +1,19 @@
+GUID 39661b5897904f95bbe3c2d02262aa06
+Type Barricade
+Rarity Epic
+Useable Barricade
+Build Vehicle
+ID 55000
+
+Size_X 3
+Size_Y 3
+Size_Z 0.7
+
+Health 300
+Range 4
+Radius 0.5
+Offset 1
+
+Explosion 55000
+
+Has_Clip_Prefab false

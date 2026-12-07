@@ -1,0 +1,12 @@
+GUID 9a0bcbbbc21e424e915e75f1a09af53e
+Type Effect
+ID 55002
+
+Blast 137
+
+Relevant_Distance 3000
+
+Lifetime 8
+
+CameraShake_Radius 20
+CameraShake_MagnitudeDegrees 50

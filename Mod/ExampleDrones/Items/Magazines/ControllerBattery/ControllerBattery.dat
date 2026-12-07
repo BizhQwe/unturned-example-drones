@@ -1,0 +1,19 @@
+GUID 64bf5daa76314a92934ef65e593746cf
+Type Magazine
+Rarity Legendary
+ID 55200
+
+Size_X 1
+Size_Y 1
+Size_Z 0.2
+
+Amount 1
+Count_Min 0
+Count_Max 1
+
+Calibers 1
+Caliber_0 55100
+
+Paintable
+
+Delete_Empty_Magazines

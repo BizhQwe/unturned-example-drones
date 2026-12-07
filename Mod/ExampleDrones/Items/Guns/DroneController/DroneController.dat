@@ -1,0 +1,34 @@
+GUID 7af13f0364814a14a318e51a87cd70cd
+Type Gun
+Rarity Epic
+Useable Gun
+Slot Primary
+ID 55100
+
+Semi
+
+Magazine 55200
+
+Ammo_Min 1
+Ammo_Max 1
+
+Caliber 55100
+
+Firerate 15
+Action Trigger
+
+Player_Damage 0
+Zombie_Damage 0
+Animal_Damage 0
+Barricade_Damage 0
+Structure_Damage 0
+Vehicle_Damage 0
+Resource_Damage 0
+Object_Damage 0
+
+Reload_Time 0
+Turret
+
+Ammo_Per_Shot 0
+Delete_Empty_Magazines
+Projectile_Lifespan 1

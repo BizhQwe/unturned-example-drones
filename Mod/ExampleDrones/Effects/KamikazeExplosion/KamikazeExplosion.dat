@@ -1,0 +1,12 @@
+GUID c30fb7bdfccb4277bc350cf2f173778d
+Type Effect
+ID 55000
+
+Blast 137
+
+Relevant_Distance 3000
+
+Lifetime 8
+
+CameraShake_Radius 20
+CameraShake_MagnitudeDegrees 50
